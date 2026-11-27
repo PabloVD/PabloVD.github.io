@@ -10,6 +10,12 @@
   img: ../images/valentiatlas.png
   desc: Interactive map of the construction year of every building in València and l'Horta, with historical maps and orthophotos. Data from the [Catastro](https://www.catastro.hacienda.gob.es/) INSPIRE, built with [MapLibre GL JS](https://maplibre.org/).
 
+- name: Stirpes
+  gh_user: PabloVD
+  repo: https://stirpes.pablovd.workers.dev
+  img: ../images/stirpes.png
+  desc: Genealogical tree viewer built from a [GEDCOM](https://en.wikipedia.org/wiki/GEDCOM) file, with family tree, timeline, map of places, origins and statistics. Built with React and [Leaflet](https://leafletjs.com/).
+
 - name: Iberian Map
   gh_user: PabloVD
   repo: https://pablovd.github.io/iberian-map/
